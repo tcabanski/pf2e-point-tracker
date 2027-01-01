@@ -6,7 +6,7 @@ import { spawn } from "node:child_process";
 const root = process.cwd();
 const dist = join(root, "dist");
 const moduleZip = join(root, "module.zip");
-const releaseFiles = ["assets", "docs", "packs", "scripts", "module.json", "readme.md"];
+const releaseFiles = ["CHANGELOG.md", "assets", "docs", "packs", "scripts", "module.json", "readme.md"];
 
 function run(command, args, options = {}) {
   return new Promise((resolve, reject) => {

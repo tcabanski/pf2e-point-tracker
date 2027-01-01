@@ -6,11 +6,15 @@ Macro-created tracker effects use the same styled counter image in the selected-
 
 ![](docs/example.png)
 
+See the [changelog](CHANGELOG.md) for release history.
+
 ## Making a Release
+* Add the release notes to the current section of [CHANGELOG.md](CHANGELOG.md), or add a new section at the top with the release tag and date.
 * Update the following fields in module.json
     * download: Update the version part of url to match the version tag of the release (e.g. v1.1.1 where 1.1.1 is the version number)
     * version: The version number of this release
 * Build module.zip with `npm run build` or `node tools/build-release.js`. The release zip includes:
+    * CHANGELOG.md
     * assets/
     * docs/
     * packs/
@@ -18,6 +22,6 @@ Macro-created tracker effects use the same styled counter image in the selected-
     * module.json
     * readme.md
 * Check in and push
-* Create the release in Github with version number as title and v{version number} as a new tag
+* Create the release in Github with version number as title and v{version number} as a new tag, using the current changelog section as the release notes
 * Add module.zip and module.json to the release
 * Add a release to the package in Foundry community settings
